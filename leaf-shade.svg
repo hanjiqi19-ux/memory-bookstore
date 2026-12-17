@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 640 690" fill="#39482a">
+ <defs>
+  <path id="leaf" d="M0 0C-14-21-34-34-21-73Q-15-91-19-107C-3-87 17-84 20-59C23-29 5-17 0 0Z"/>
+  <g id="pair">
+   <use xlink:href="#leaf" transform="rotate(-58) scale(.85 .82)"/>
+   <use xlink:href="#leaf" transform="translate(1 -6) rotate(32) scale(1 .97)"/>
+  </g>
+  <g id="tip">
+   <path d="M-4 0Q-19-97 31-185Q-12-83 3 0Z"/>
+   <use xlink:href="#pair" transform="translate(-7 -36) rotate(6) scale(.86)"/>
+   <use xlink:href="#pair" transform="translate(1 -101) rotate(20) scale(.8)"/>
+   <use xlink:href="#leaf" transform="translate(24 -171) rotate(27) scale(.56 .72)"/>
+  </g>
+  <g id="twig">
+   <path d="M-7 0Q0-105-68-227Q6-125 6 0Z"/>
+   <use xlink:href="#tip" transform="translate(-12 -91) rotate(-68) scale(.62 .94)"/>
+   <use xlink:href="#tip" transform="translate(-30 -135) rotate(23) scale(.7)"/>
+   <use xlink:href="#tip" transform="translate(-53 -201) rotate(-17) scale(.72)"/>
+   <use xlink:href="#pair" transform="translate(0 -41) rotate(35)"/>
+  </g>
+ </defs>
+ <path d="M-33 10Q143 55 212 173T408 361Q270 294 198 186T-33 45ZM-19 161Q141 215 154 445Q118 220-19 190Z"/>
+ <use xlink:href="#twig" transform="translate(74 82) rotate(112) scale(1.27 .96)"/>
+ <use xlink:href="#twig" transform="translate(182 147) rotate(86) scale(.86 1.15)"/>
+ <use xlink:href="#twig" transform="translate(229 209) rotate(153) scale(.85 .75)"/>
+ <use xlink:href="#tip" transform="translate(371 341) rotate(121) scale(.84)"/>
+ <use xlink:href="#twig" transform="translate(59 224) rotate(196) scale(1.23)"/>
+ <use xlink:href="#tip" transform="translate(144 380) rotate(165) scale(.82)"/>
+ <use xlink:href="#tip" transform="translate(254 25) rotate(112) scale(1.32 .75)"/>
+ <use xlink:href="#tip" transform="translate(0 1) rotate(152)"/>
+</svg>

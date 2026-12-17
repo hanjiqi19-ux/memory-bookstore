@@ -1,0 +1,65 @@
+.home-scenery-backdrop { position: fixed; inset: auto 0 0; height: clamp(220px, 40vw, 500px); z-index: 0; pointer-events: none; overflow: hidden; opacity: 0; visibility: hidden; transition: opacity .45s ease; background: #ece5d1; }
+.has-home-scenery .home-scenery-backdrop { opacity: .64; visibility: visible; }
+.home-scenery-backdrop::after { content: ''; position: absolute; inset: 0; background: linear-gradient(to bottom,#f7f1e6 0%,#f7f1e6b3 24%,transparent 75%),linear-gradient(to right,#f7f1e620,#f7f1e6db 19%,#f7f1e6f5 38%,#f7f1e6f5 66%,#f7f1e6bb 85%,#f7f1e620); }
+.home-scenery-backdrop .home-scene-picture { width: 100%; height: 100%; }
+body.has-home-scenery>main { position: relative; z-index: 1; }
+body.has-home-scenery>header { position: relative; z-index: 2; }
+body.has-home-scenery>.footer { position: relative; z-index: 1; }
+.home-scroll-scene { position: relative; margin: 0 0 28px; border: 1px solid #cfc2a7; background: #f0e6d4; border-radius: 18px; overflow: hidden; box-shadow: 0 8px 24px #6a51390a; }
+.home-scroll-scene[hidden] { display: none; }
+.home-scene-caption { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 15px 24px; background: #fbf6ed; border-bottom: 1px solid #deceb3; }
+.home-scene-kicker { display: block; color: #7b8467; font: .78rem/1.7 "Microsoft YaHei","PingFang SC",sans-serif; letter-spacing: 2px; }
+.home-scene-caption p { margin: 2px 0 0; color: #574832; font: 1.15rem/1.7 SimSun,"Songti SC",serif; }
+.home-scene-motion { min-height: 48px; padding: 8px 12px; color: #76674f; border: 1px solid #d1c3a8; background: transparent; border-radius: 30px; font-size: .83rem; flex-shrink: 0; }
+.home-scene-motion:disabled { opacity: .75; cursor: default; }
+.home-scene-window { height: clamp(240px,27vw,330px); overflow: hidden; background: #efe3cf; }
+.home-scene-picture { display: block; width: 100%; height: 100%; }
+.home-scene-foot { display: flex; justify-content: space-between; align-items: center; gap: 20px; min-height: 54px; padding: 12px 24px; color: #80725e; background: #fbf6ed; font-size: .83rem; }
+.home-scene-track { display: block; flex-shrink: 0; width: 88px; height: 3px; background: #d9d2bc; overflow: hidden; border-radius: 10px; }
+.home-scene-track i { display: block; width: 100%; height: 100%; transform: scaleX(.04); transform-origin: left; background: #8c9b71; }
+.has-home-scenery .circle-nav { background: #f7f1e6e8; }
+.has-home-scenery .circle-heading { padding-bottom: 22px; }
+.has-home-scenery .circle-feed-bar,.has-home-scenery .circle-feed-status { background: #f7f1e6eb; border-radius: 6px; }
+.has-home-scenery .circle-boundary { background: #f7f1e6ed; }
+.home-plant-leaves { transform-box: fill-box; transform-origin: 50% 100%; animation: home-leaf-sway 6s ease-in-out infinite alternate paused; }
+.home-tree-leaves { transform-box: fill-box; transform-origin: 0 70%; animation: home-leaf-sway 7.5s ease-in-out infinite alternate paused; }
+.home-garden-flowers { transform-box: fill-box; transform-origin: center bottom; animation: home-flower-sway 5s ease-in-out infinite alternate paused; }
+.home-dog-tail { transform-box: fill-box; transform-origin: 90% 95%; animation: home-tail-wag 1.5s ease-in-out infinite alternate paused; }
+.home-cat-eyes { transform-box: fill-box; transform-origin: center; animation: home-cat-blink 7s ease-in-out infinite paused; }
+.home-tv-glow { animation: home-television-light 7s ease-in-out infinite alternate paused; }
+.home-scenery-running :is(.home-plant-leaves,.home-tree-leaves,.home-garden-flowers,.home-dog-tail,.home-cat-eyes,.home-tv-glow) { animation-play-state: running; }
+.home-dog-leg { transform-box: fill-box; transform-origin: center top; }
+.home-scenery-walking .home-dog-leg-back { animation: home-dog-step .42s ease-in-out infinite alternate; }
+.home-scenery-walking .home-dog-leg-front { animation: home-dog-step .42s ease-in-out -.42s infinite alternate-reverse; }
+.home-scenery-walking .home-dog-bob { animation: home-dog-bob .42s ease-in-out infinite alternate; }
+@keyframes home-leaf-sway { from { transform: rotate(-1.2deg); } to { transform: rotate(1.8deg); } }
+@keyframes home-flower-sway { from { transform: skewX(-1.2deg); } to { transform: skewX(1.2deg); } }
+@keyframes home-tail-wag { from { transform: rotate(-9deg); } to { transform: rotate(9deg); } }
+@keyframes home-cat-blink { 0%,43%,48%,100% { transform: scaleY(1); } 45%,46% { transform: scaleY(.2); } }
+@keyframes home-television-light { from { opacity: .65; } to { opacity: .95; } }
+@keyframes home-dog-step { from { transform: rotate(-12deg); } to { transform: rotate(12deg); } }
+@keyframes home-dog-bob { from { transform: translateY(0); } to { transform: translateY(-2px); } }
+@media (max-width: 760px) {
+  .home-scene-window { height: 250px; }
+  .home-scene-caption { padding: 14px 18px; }
+  .home-scene-foot { padding-inline: 18px; }
+  .home-scenery-backdrop { height: 260px; }
+  .home-scenery-backdrop::after { background: linear-gradient(#f7f1e6,#f7f1e6a3 35%,#f7f1e677 75%),linear-gradient(to right,transparent,#f7f1e6bd 30%,#f7f1e6bd 70%,transparent); }
+}
+@media (max-width: 480px) {
+  .home-scroll-scene { border-radius: 13px; margin-bottom: 22px; }
+  .home-scene-caption { padding: 12px 14px; gap: 8px; }
+  .home-scene-caption p { font-size: 1rem; }
+  .home-scene-kicker { font-size: .78rem; letter-spacing: 0; }
+  .home-scene-motion { padding: 8px; font-size: .78rem; max-width: 116px; line-height: 1.5; }
+  .home-scene-window { height: 210px; }
+  .home-scene-foot { gap: 10px; padding: 10px 14px; font-size: .78rem; }
+  .home-scene-track { width: 38px; }
+}
+@media (max-width: 720px) {
+  .home-scenery-backdrop { bottom: calc(66px + env(safe-area-inset-bottom)); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .home-scenery-backdrop { transition: none; }
+  .home-scene-picture * { animation: none !important; }
+}

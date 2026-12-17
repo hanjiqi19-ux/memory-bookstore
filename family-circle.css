@@ -1,0 +1,94 @@
+.family-circle { --circle-sage: #5b725b; --circle-border: #dacdb8; padding-block: 10px 32px; }
+.circle-nav { display: flex; gap: 24px; border-bottom: 1px solid var(--circle-border); }
+.circle-tab { min-height: 56px; padding: 8px 3px 12px; color: #7a6b58; border: 0; background: transparent; border-bottom: 3px solid transparent; font-size: 1rem; }
+.circle-tab.active { color: #762f2c; font-weight: 700; border-bottom-color: #762f2c; }
+.circle-heading { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 32px 0 26px; }
+.circle-heading>div { min-width: 0; }
+.circle-eyebrow { color: var(--circle-sage); margin: 0 0 8px; letter-spacing: 2px; font-size: .83rem; }
+.circle-heading h1 { font: normal clamp(1.75rem, 3.1vw, 2.5rem)/1.5 SimSun, "Songti SC", serif; margin: 0 0 12px; letter-spacing: 2px; }
+.circle-heading p:not(.circle-eyebrow) { font-size: 1rem; color: #756754; margin: 0; max-width: 700px; }
+.circle-heading .btn { flex-shrink: 0; border-radius: 50px; }
+.circle-layout { display: grid; grid-template-columns: minmax(0, 1fr) 290px; gap: 28px; align-items: start; }
+.circle-main, .circle-side { min-width: 0; }
+.circle-composer { border: 1px solid var(--circle-border); background: #fffaf1; border-radius: 15px; overflow: hidden; margin-bottom: 26px; box-shadow: 0 4px 18px #58412805; }
+.circle-compose-prompt { display: flex; align-items: center; gap: 16px; width: 100%; min-height: 100px; padding: 22px; border: 0; background: transparent; text-align: left; color: #4d4034; font-size: 1.05rem; }
+.circle-compose-prompt small { display: block; margin-top: 3px; color: #83745e; font-size: .83rem; }
+.circle-compose-icon { width: 48px; height: 48px; flex-shrink: 0; display: grid; place-items: center; background: #e9eadc; border-radius: 50%; color: #5b725b; font-size: 1.7rem; }
+.circle-compose-modes { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); border-top: 1px solid #ece1ce; }
+.circle-compose-modes button { min-height: 54px; border: 0; background: transparent; color: #6e5a43; font-size: .94rem; padding: 10px 5px; }
+.circle-compose-modes button+button { border-left: 1px solid #ece1ce; }
+.circle-compose-modes button:hover { background: #f3eddf; }
+.circle-feed-bar { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px 16px; }
+.circle-feed-bar h2 { font-size: 1.3rem; margin: 0; }
+.circle-feed-bar>div { display: flex; align-items: center; gap: 5px; min-width: 0; max-width: 100%; }
+.circle-space-label { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden; }
+#circle-space { width: auto; max-width: 220px; background-color: transparent; padding: 8px 30px 8px 10px; font-size: .83rem; border-color: #d9ceb8; }
+.circle-feed-status { font-size: .83rem; color: #7c6b56; line-height: 1.8; margin-block: 12px 18px; }
+.circle-feed-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 20px; align-items: start; }
+.circle-story { min-width: 0; background: #fffaf1; border: 1px solid #e1d5c0; border-radius: 14px; overflow: hidden; }
+.circle-story-top { display: flex; gap: 9px; align-items: center; padding: 16px 14px; }
+.circle-avatar { display: grid; place-items: center; flex-shrink: 0; width: 36px; height: 36px; border-radius: 50%; background: #e8d7bd; color: #76553c; font-family: SimSun, serif; }
+.circle-story-top>div { min-width: 0; flex: 1; }
+.circle-story-top strong { display: block; font-weight: 500; font-size: .89rem; overflow-wrap: anywhere; line-height: 1.5; }
+.circle-story-top p { font-size: .78rem; color: #776b59; margin: 3px 0 0; line-height: 1.6; overflow-wrap: anywhere; }
+.circle-audience { font-size: .78rem; color: #6d7c55; writing-mode: horizontal-tb; flex-shrink: 0; }
+.circle-photo { display: block; width: 100%; aspect-ratio: 4/3; object-fit: cover; }
+.circle-story-text { padding: 18px; }
+.circle-story-text h3 { font: normal 1.25rem/1.7 SimSun, "Songti SC", serif; margin: 0 0 8px; overflow-wrap: anywhere; }
+.circle-story-text p { font-size: 1rem; white-space: pre-wrap; overflow-wrap: anywhere; color: #675b49; margin-block: 0 14px; }
+.circle-story audio { display: block; width: 100%; max-width: 100%; margin-bottom: 18px; }
+.circle-story .circle-audio-label { font-size: .83rem; color: var(--circle-sage); margin-bottom: 8px; }
+.circle-story-actions { border-top: 1px solid #e9dfcd; display: flex; flex-wrap: wrap; align-items: center; gap: 5px 12px; padding-top: 8px; }
+.circle-story-actions span { font-size: .78rem; color: #85735d; }
+.circle-read { min-height: 48px; border: 0; background: transparent; color: #762f2c; padding: 8px 0; font-size: .94rem; text-align: left; }
+.circle-side>section { padding: 24px; margin-bottom: 20px; border: 1px solid #ded4be; border-radius: 13px; }
+.circle-question { background: #e8ecdf; border-color: #cdd4bc !important; position: relative; }
+.circle-side-label { display: block; margin: 0 0 16px; color: #617156; font-size: .83rem; letter-spacing: 1px; }
+.circle-side h2 { font-size: 1.3rem; line-height: 1.7; letter-spacing: 1px; margin-bottom: 12px; }
+.circle-side p:not(.circle-side-label) { font-size: .94rem; line-height: 1.9; margin: 0 0 18px; color: #70634f; }
+.circle-side .btn { border-radius: 7px; padding-inline: 12px; width: 100%; font-size: .89rem; white-space: normal; }
+.circle-question .btn { border-color: #8e9b7c; color: #526348; }
+.circle-question .plain { display: block; margin: 8px auto 0; color: #657458; }
+.circle-together { background: #f2e3d0; }
+.circle-together .circle-side-label { color: #936c49; }
+.circle-boundary { background: transparent; border-style: dashed !important; }
+.circle-boundary h3 { margin: 0 0 12px; font-size: .94rem; font-weight: 500; }
+.circle-boundary .plain { color: #762f2c; padding-inline: 0; text-align: left; }
+.circle-empty { display: grid; justify-items: center; text-align: center; padding: 42px 24px; background: #fbf6ed; border: 1px dashed #d4c7af; border-radius: 15px; }
+.circle-empty h3 { font: normal 1.3rem/1.7 SimSun, "Songti SC", serif; margin: 22px 0 10px; }
+.circle-empty p { max-width: 440px; color: #7c6d56; font-size: .94rem; margin: 0 0 20px; }
+.circle-empty-window { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; width: 62px; height: 68px; padding: 5px; border: 4px solid #9a7d59; border-radius: 22px 22px 0 0; background: #ae9470; }
+.circle-empty-window i { background: #dde3cb; }
+.circle-empty-window i:first-child { border-top-left-radius: 10px; }
+.circle-empty-window i:nth-child(2) { border-top-right-radius: 10px; }
+.circle-pages { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px; margin-block: 24px; }
+.circle-pages span { font-size: .83rem; color: #7c6d56; }
+.circle-pages .btn { padding-inline: 16px; }
+.circle-layout button:disabled { opacity: .5; cursor: default; }
+@media (max-width: 1100px) {
+  .circle-layout { grid-template-columns: minmax(0,1fr) 250px; gap: 20px; }
+  .circle-feed-grid { grid-template-columns: minmax(0,1fr); }
+  .circle-side>section { padding: 20px; }
+}
+@media (max-width: 760px) {
+  .circle-layout { grid-template-columns: minmax(0,1fr); }
+  .circle-side { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 16px; }
+  .circle-side>section { margin: 0; }
+  .circle-boundary { grid-column: 1/-1; }
+  .circle-heading { flex-direction: column; align-items: start; gap: 18px; padding-block: 24px; }
+  .circle-heading .btn { width: 100%; }
+  .circle-heading h1 { font-size: 1.8rem; }
+  .circle-heading p:not(.circle-eyebrow) { font-size: 1rem; }
+}
+@media (max-width: 480px) {
+  .circle-nav { gap: 0; display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); }
+  .circle-tab { font-size: .94rem; min-width: 0; padding-inline: 2px; }
+  .circle-compose-prompt { padding: 18px 14px; gap: 10px; font-size: 1rem; }
+  .circle-compose-icon { width: 38px; height: 38px; }
+  .circle-compose-prompt small { font-size: .83rem; }
+  .circle-side { grid-template-columns: minmax(0,1fr); }
+  .circle-feed-bar>div { flex: 1; }
+  #circle-space { width: 100%; max-width: none; min-width: 0; flex: 1; }
+  .circle-empty { padding: 30px 16px; }
+  .circle-pages span { order: 3; width: 100%; text-align: center; }
+}

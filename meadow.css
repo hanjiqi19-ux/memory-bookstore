@@ -1,0 +1,23 @@
+.footer#about{padding:28px 0 0;position:relative;z-index:1;background:transparent}
+.footer#about p{margin:0 16px;position:relative;z-index:1}
+.meadow{position:relative;width:100%;height:clamp(224px,24vw,350px);margin-top:-8px;overflow:hidden;pointer-events:none;user-select:none}
+/* Late-afternoon light falls across the paper, fading before the footer text. */
+.meadow::before{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:
+    radial-gradient(ellipse 22% 65% at 24% 49%,#fffef2d9,transparent 85%),
+    linear-gradient(53deg,transparent 6%,#fffdf1a6 14%,transparent 18%,#fffdecbd 26%,transparent 34% 38%,#fffbe68a 41%,transparent 46%),
+    radial-gradient(ellipse 61% 99% at 26% 74%,#ffd47b85,#ffd68b3b 54%,transparent 86%);
+  mask-image:linear-gradient(transparent,#000 48%);
+}
+.meadow canvas{position:absolute;inset:0;width:100%;height:100%;display:block;mask-image:linear-gradient(transparent,#000 10%)}
+.meadow .meadow-back{filter:blur(1.65px);opacity:.69}
+.meadow .meadow-soft{filter:blur(.78px);opacity:.88}
+.meadow canvas[role=button]{pointer-events:auto;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.meadow canvas[role=button]:focus-visible{outline:2px solid var(--red);outline-offset:-4px}
+.meadow canvas[aria-disabled=true]{pointer-events:none}
+.meadow-flight{position:fixed;inset:0;width:100%;height:100%;z-index:8;pointer-events:none;user-select:none}
+@media(max-width:600px){
+  .meadow{height:clamp(194px,52vw,234px)}
+}
+@media print{.meadow,.meadow-flight{display:none}}

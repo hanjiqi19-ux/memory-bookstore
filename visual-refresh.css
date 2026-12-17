@@ -1,0 +1,77 @@
+/* 家庭相册视觉：温暖纸张、清晰正文与低调的植物色点缀。 */
+:root { --ink:#352a22; --paper:#f7f1e6; --muted:#685b4e; --line:#d8cbb6; }
+body { color:var(--ink); }
+header { background:#fcf7ed; border-bottom:1px solid #d9ccb7; }
+.top { padding-block:18px; }
+.brand strong { font-family:"Songti SC",SimSun,serif; color:#4b3027; }
+.seal { border-radius:3px; background:#853b32; color:#fff9ed; border-color:#853b32; }
+.book-nav a { border-radius:32px; padding:5px 14px; transition:background .18s,color .18s; }
+.book-nav a[aria-current="page"] { background:#efe1d2; color:#762f2c; text-decoration:none; }
+.tools .btn,.book-bottom .btn { background:#762f2c; border-color:#762f2c; border-radius:10px; }
+.family-circle { --circle-border:#ded0bb; --circle-sage:#506c58; }
+.circle-nav { gap:8px; padding:10px 0; border-bottom:1px solid #dfd1bc; }
+.circle-tab { padding:9px 22px; border:1px solid transparent; border-radius:28px; color:#635447; }
+.circle-tab.active { background:#754137; border-color:#754137; color:#fffaf1; }
+.circle-heading { position:relative; padding:34px 30px; margin:20px 0; background:#efe5d4; border:1px solid #dfcfb8; border-radius:18px; overflow:hidden; }
+.circle-heading::after { content:'✿'; position:absolute; top:-55px; right:18%; font-size:155px; line-height:1; color:#a6b492; opacity:.16; pointer-events:none; }
+.circle-heading>div,.circle-heading .btn { position:relative; z-index:1; }
+.circle-heading h1 { color:#49352b; line-height:1.35; }
+.circle-eyebrow { font-weight:700; letter-spacing:2px; }
+.circle-heading p:not(.circle-eyebrow) { color:#645548; }
+.circle-heading .btn { box-shadow:0 5px 12px #793e3224; }
+.home-scroll-scene { border-radius:15px; border-color:#ddcdb3; box-shadow:0 8px 24px #705b4012; }
+.home-scene-caption,.home-scene-foot { background:#fffaf1; }
+.circle-layout { gap:26px; }
+.circle-composer,.circle-story { background:#fffcf5; border-color:#e2d6c2; box-shadow:0 8px 22px #614a3010; }
+.circle-composer { border-radius:16px; }
+.circle-compose-prompt { padding:24px; }
+.circle-compose-icon { background:#e0e8d9; color:#4f6e54; }
+.circle-compose-modes button { color:#5e4d3e; font-weight:600; }
+.circle-compose-modes button:hover { background:#f3ecdf; }
+.circle-feed-bar { padding:8px 0; }
+.circle-feed-bar h2 { color:#49352b; font-size:1.4rem; }
+.circle-feed-status { color:#665646; }
+.circle-story { border-radius:13px; }
+.circle-story-top { padding:18px; }
+.circle-avatar { width:42px; height:42px; background:#e9d5bc; font-size:1rem; }
+.circle-audience { color:#4f694c; background:#e9efdf; border-radius:20px; padding:3px 9px; }
+.circle-photo { width:calc(100% - 24px); margin:0 12px; border:6px solid #fff; border-radius:3px; box-shadow:0 3px 12px #503f3021; }
+.circle-story-text { padding:20px; }
+.circle-story-text h3 { color:#3e3028; font-size:1.3rem; }
+.circle-story-text p { color:#5f5245; line-height:1.9; }
+.circle-read { font-weight:700; }
+.circle-side>section { border-radius:15px; box-shadow:0 6px 20px #654c300c; }
+.circle-question { background:#e7ede1; border-color:#cad6c1!important; }
+.circle-together { background:#f3e4d3; }
+.circle-boundary { background:#faf5eb!important; }
+.circle-side p:not(.circle-side-label) { color:#5e5345; }
+.circle-empty { background:#faf5ea; border:1px solid #ded1bb; padding:38px 24px; }
+.circle-empty h3 { color:#4c382c; }
+.circle-empty p { color:#655747; }
+.circle-empty-window { transform:rotate(-3deg); box-shadow:4px 5px 0 #e9dbc2; }
+.book-page .book-title { color:#48352c; }
+#book-person-index .book-person-button { padding:20px; border:1px solid #ddcfb8; border-radius:12px; box-shadow:0 5px 16px #5d4a3210; }
+#book-person-index .book-person-button::before { content:'人'; display:inline-grid; place-items:center; width:42px; height:42px; margin-right:12px; border-radius:50%; background:#e8dfca; color:#75634c; font-family:SimSun,serif; }
+#book-family>.book-tabs .chip,.family-room>.book-tabs .chip { border-color:#d7c8ae; background:#faf5eb; color:#645243; }
+#book-family>.book-tabs .chip.active,.family-room>.book-tabs .chip.active { background:#754137; border-color:#754137; color:#fffaf1; }
+.book-card,.family-card { border-radius:12px; }
+.modal { background:#fcf8ef; border:1px solid #d8c8ad; box-shadow:0 22px 70px #2c201c33; }
+.modal-head { background:#fcf8ef; }
+.modal input:not([type=file]),.modal textarea,.modal select { border-color:#bdad95; background:#fffefa; }
+.book-bottom { background:#fffaf1; }
+@media (max-width:760px) {
+ .circle-heading { margin:14px 0; padding:24px 20px; }
+ .circle-heading::after { right:-18px; top:-32px; font-size:115px; }
+ .circle-nav { gap:4px; }
+ .circle-tab { padding:8px 5px; }
+ .circle-compose-prompt { padding:20px 16px; }
+ .circle-side>section { padding:20px; }
+}
+@media (max-width:480px) {
+ .circle-heading { padding:22px 18px; }
+ .circle-heading .btn { width:100%; }
+ .circle-tab { font-size:.9rem; }
+ .circle-photo { width:calc(100% - 20px); margin-inline:10px; }
+ .circle-empty { padding:30px 18px; }
+}
+@media (prefers-reduced-motion:reduce) { .book-nav a { transition:none; } }
